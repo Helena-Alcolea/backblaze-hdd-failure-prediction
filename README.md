@@ -1,6 +1,6 @@
 # Predicting hard-drive failures with Backblaze Drive Stats
 
-💽 **[Live dashboard](https://backblaze-hdd-failure-prediction.streamlit.app/)**
+💽 **[Live dashboard](https://helena-alcolea.github.io/backblaze-hdd-failure-prediction/)**
 
 Every day, the technician of a data centre has to decide which hard drives to back up or replace before they
 fail. This project gives that technician a short daily list. A LightGBM model gives every hard drive a daily
@@ -196,8 +196,10 @@ The first screenshot shows the list of one day, and the second shows one drive.
 
 ![The app: one drive's details, why it is on the list and its risk score day by day](output_figures/app_drive.png)
 
-The app lives in [`streamlit_dashboard_github/`](streamlit_dashboard_github/README.md), with its own data and a
-README that explains how to read it and run it on your computer.
+The app is a static web page in [`docs/`](docs/), published with GitHub Pages: the browser draws everything from
+small data files, so it opens at once. It started as a Streamlit app, which stays in
+[`streamlit_dashboard_github/`](streamlit_dashboard_github/README.md) with its own data and a README that explains
+how to read the risk score and how to run it on your computer.
 
 ## The notebooks
 
@@ -223,6 +225,6 @@ so they can be read here; the pipeline that computes the data stays outside this
 ## Credits and licence
 
 Data: [Backblaze Drive Stats](https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data), published
-by Backblaze. The app's header photo is "StoragePod" by ChrisDag, under CC BY 2.0, cropped (see
-[`streamlit_dashboard_github/static/CREDITS.md`](streamlit_dashboard_github/static/CREDITS.md)). The code is under
-the MIT licence (see [`LICENSE`](LICENSE)).
+by Backblaze. The app's header photo is "StoragePod" by ChrisDag, under CC BY 2.0, cropped, and its font is
+Source Sans 3 by Adobe, under the SIL Open Font License (see [`docs/static/CREDITS.md`](docs/static/CREDITS.md)).
+The code is under the MIT licence (see [`LICENSE`](LICENSE)).

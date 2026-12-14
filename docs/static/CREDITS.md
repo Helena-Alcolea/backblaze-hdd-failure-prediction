@@ -8,5 +8,8 @@ License: Creative Commons Attribution 2.0 Generic (CC BY 2.0), https://creativec
 
 Changes: cropped; the page darkens it with a gradient so that the title can be read.
 
+`../preview.jpg`, the picture shown when the page's link is shared (1200 × 627 px), uses this photo too, modified
+in the same way and cropped again, next to a chart drawn by the page.
+
 `../fonts/SourceSans3-Variable.woff2` is Source Sans 3 by Adobe, the font Streamlit uses (the same file Streamlit
 ships), under the SIL Open Font License 1.1: https://openfontlicense.org

@@ -56,6 +56,7 @@ Then open http://localhost:8000.
 | `data/meta.json` | The alert line, the days the page covers and the number of new alerts of each day |
 | `data/months/` | One file per month with the alerts of each day, ordered by risk score: each drive's details, its ten weights (SHAP) and its daily risk score |
 | `fonts/` | The font, Source Sans 3 |
+| `preview.jpg` | The picture shown when the page's link is shared, for example on LinkedIn: the header and the daily risk score of a real drive |
 | `static/` | The header photo, and the credits of the photo and the font |
 
 ## Where the data come from
@@ -68,5 +69,5 @@ nothing else: neither the model nor the Backblaze data.
 ## Credits
 
 Data: [Backblaze Drive Stats](https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data). Header
-photo: a Backblaze Storage Pod by ChrisDag, licensed under CC BY 2.0. Font: Source Sans 3 by Adobe, under the SIL
-Open Font License. See [`static/CREDITS.md`](static/CREDITS.md).
+photo: a Backblaze Storage Pod by ChrisDag, licensed under CC BY 2.0, also used in `preview.jpg`. Font: Source Sans 3
+by Adobe, under the SIL Open Font License. See [`static/CREDITS.md`](static/CREDITS.md).

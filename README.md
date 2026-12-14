@@ -196,10 +196,11 @@ The first screenshot shows the list of one day, and the second shows one drive.
 
 ![The app: one drive's details, why it is on the list and its risk score day by day](output_figures/app_drive.png)
 
-The app is a static web page in [`docs/`](docs/), published with GitHub Pages: the browser draws everything from
-small data files, so it opens at once. It started as a Streamlit app, which stays in
-[`streamlit_dashboard_github/`](streamlit_dashboard_github/README.md) with its own data and a README that explains
-how to read the risk score and how to run it on your computer.
+The app is a static web page in [`docs/`](docs/README.md), published with GitHub Pages: the browser draws
+everything from small data files, so it opens at once. Its README explains how to read it and how to open it on
+your computer. The first version of the app, made with Streamlit, stays in
+[`streamlit_dashboard_github/`](streamlit_dashboard_github/README.md) and is still online on
+[Streamlit Community Cloud](https://backblaze-hdd-failure-prediction.streamlit.app/).
 
 ## The notebooks
 

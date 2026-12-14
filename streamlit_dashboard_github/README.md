@@ -4,7 +4,8 @@ A [Streamlit](https://streamlit.io) app that shows, day by day, which hard drive
 technician should check first, according to the model of the project
 [Predicting hard-drive failures with Backblaze Drive Stats](../README.md). It is in English and Spanish.
 
-You can open it online from the link at the top of the [main README](../README.md), or run it on your computer.
+You can open it online at [backblaze-hdd-failure-prediction.streamlit.app](https://backblaze-hdd-failure-prediction.streamlit.app/),
+or run it on your computer.
 
 ## What you see
 

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The page loads only its own files: no scripts, fonts or data from other sites, and it sends nothing. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Alerta temprana · Discos duros</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BD%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="texts.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="row right">
+    <div class="lang" id="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true"></button>
+      <button type="button" data-lang="en" aria-pressed="false"></button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="accent"></div>
+    <h1 id="title"></h1>
+    <p id="intro"></p>
+  </header>
+
+  <div class="row center daynav">
+    <button type="button" class="plain" id="previous"></button>
+    <div class="field">
+      <div class="label-row"><label for="day-input" id="day-label"></label><span id="day-tip"></span></div>
+      <input type="date" id="day-input" required>
+    </div>
+    <button type="button" class="plain" id="next"></button>
+  </div>
+
+  <div class="note warning" id="first-day" hidden></div>
+
+  <div class="row center kpis">
+    <div class="box metric"><span class="label" id="new-label"></span><span class="value" id="new-value"></span></div>
+    <div class="box metric"><span class="label" id="reviewed-label"></span><span class="value" id="reviewed-value"></span></div>
+  </div>
+
+  <div class="row center switch-row">
+    <label class="switch">
+      <input type="checkbox" id="outcome">
+      <span class="slot" aria-hidden="true"></span>
+      <span id="outcome-label"></span>
+    </label>
+    <span id="outcome-tip" class="on-page"></span>
+  </div>
+
+  <div id="day-content"><p class="loading">Cargando… / Loading…</p></div>
+
+  <footer class="box plain footer">
+    <p id="footer"></p>
+    <p id="credit"></p>
+  </footer>
+</main>
+</body>
+</html>

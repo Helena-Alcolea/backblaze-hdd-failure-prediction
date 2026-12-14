@@ -9,7 +9,8 @@ according to the model of the project
 It is a static page, published with GitHub Pages: HTML, CSS and JavaScript written by hand, with no server and no
 external libraries. The browser downloads small data files and draws the list, the details and the chart itself,
 so the page opens at once and never falls asleep. It shows the same as the first version of the app, made with
-Streamlit, which is in [`streamlit_dashboard_github/`](../streamlit_dashboard_github/README.md).
+Streamlit, which is in [`streamlit_dashboard_github/`](../streamlit_dashboard_github/README.md) and is still online
+on [Streamlit Community Cloud](https://backblaze-hdd-failure-prediction.streamlit.app/).
 
 ## What you see
 
